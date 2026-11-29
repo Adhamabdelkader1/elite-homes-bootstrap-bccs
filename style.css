@@ -1,4 +1,4 @@
-/* ===== Base / reset (Bootstrap reboot -> match Tailwind preflight) ===== */
+
 html {
   scroll-padding-top: 60px;
 }
@@ -148,7 +148,6 @@ button {
   --hv: #4338ca;
 }
 
-/* ===== Header ===== */
 .site-header {
   position: fixed;
   top: 0;
@@ -782,7 +781,6 @@ button {
   color: #ddd6fe;
 }
 
-/* ===== Section headers ===== */
 .sec-head {
   text-align: center;
   margin-bottom: 4rem;
@@ -879,7 +877,7 @@ button {
   color: #ddd6fe;
 }
 
-/* ===== Featured ===== */
+
 .grid-feat {
   display: grid;
   grid-template-columns: 1fr;
